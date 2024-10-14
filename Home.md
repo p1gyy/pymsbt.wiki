@@ -4,4 +4,4 @@ Currently, this library supports parsing and editing of sections LBL1 and TXT2 i
 
 <br>
 
-Please see the other pages in this wiki for more explanation of this library.
+Please see the other pages in this wiki for a greater explanation of this library.
